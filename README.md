@@ -2,7 +2,7 @@
 
 # Reserva de espaços com calendário de arrastar
 
-[![Testes](https://github.com/NullVulp/booking-calendar/actions/workflows/testes.yml/badge.svg)](https://github.com/NullVulp/booking-calendar/actions/workflows/testes.yml)
+[![Testes](https://github.com/CodeWhispering/booking-calendar/actions/workflows/testes.yml/badge.svg)](https://github.com/CodeWhispering/booking-calendar/actions/workflows/testes.yml)
 
 Reserva de salas de reunião, quadras, auditório e estúdio, com o que estes sistemas costumam ter:
 
